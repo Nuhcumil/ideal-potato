@@ -1,0 +1,2 @@
+git checkout main
+git pull  # 拉取最新的main分支代码
